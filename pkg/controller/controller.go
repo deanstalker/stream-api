@@ -6,7 +6,7 @@ import (
 	"encoding/xml"
 	"errors"
 	"fmt"
-	"github.com/deanstalker/dean-stalker-stream-overlay/pkg/model"
+	"github.com/deanstalker/stream-api/pkg/model"
 	"io"
 	"log"
 	"math/rand"

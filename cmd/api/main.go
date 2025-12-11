@@ -2,13 +2,14 @@ package main
 
 import (
 	"errors"
-	controller "github.com/deanstalker/dean-stalker-stream-overlay/pkg/controller"
 	"log"
 	"math/rand"
 	"net/http"
 	"os"
 	"strings"
 	"time"
+
+	controller "github.com/deanstalker/stream-api/pkg/controller"
 )
 
 func main() {

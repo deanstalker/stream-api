@@ -1,4 +1,4 @@
-module github.com/deanstalker/dean-stalker-stream-overlay
+module github.com/deanstalker/stream-api
 
 go 1.24.4
 
